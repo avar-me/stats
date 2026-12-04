@@ -1,12 +1,12 @@
 {
   "cards": [
     {
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "definition": "Текущее число участников канала по getChatMemberCount на момент снимка. История — это накопленные снимки, а не восстановленные прошлые дни. Сумма по каналам считает человека в двух каналах дважды и не является числом уникальных пользователей.",
       "delta_30d": null,
       "delta_30d_from": null,
-      "delta_7d": -1,
-      "delta_7d_from": "2026-11-26",
+      "delta_7d": 0,
+      "delta_7d_from": "2026-11-27",
       "entities": 3,
       "entities_with_value": 3,
       "href": "#source-telegram_channels",
@@ -18,18 +18,18 @@
       "status": "ok",
       "title": "Подписчики",
       "unit": "subscribers",
-      "updated_at": "2026-12-03T01:56:17Z",
-      "value": 288,
+      "updated_at": "2026-12-04T04:04:02Z",
+      "value": 289,
       "window_30d": null,
       "window_7d": null
     },
     {
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "definition": "Число стикеров, которое Telegram возвращает в getStickerSet. Это размер набора, а не число установок и не число пользователей.",
       "delta_30d": null,
       "delta_30d_from": null,
       "delta_7d": 0,
-      "delta_7d_from": "2026-11-26",
+      "delta_7d_from": "2026-11-27",
       "entities": 1,
       "entities_with_value": 1,
       "href": "#source-telegram_stickers",
@@ -41,13 +41,13 @@
       "status": "ok",
       "title": "Стикеров в наборе",
       "unit": "stickers",
-      "updated_at": "2026-12-03T01:56:17Z",
+      "updated_at": "2026-12-04T04:04:02Z",
       "value": 31,
       "window_30d": null,
       "window_7d": null
     },
     {
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "definition": "Просмотры из Cloudflare Web Analytics (набор rumPageloadEventsAdaptiveGroups, поле count, маяк в браузере, bot: 0). Это не HTTP-запросы зоны и не уникальные посетители.",
       "delta_30d": null,
       "delta_30d_from": null,
@@ -64,25 +64,25 @@
       "status": "ok",
       "title": "Просмотры страниц",
       "unit": "views",
-      "updated_at": "2026-12-03T01:56:17Z",
-      "value": 10,
+      "updated_at": "2026-12-04T04:04:02Z",
+      "value": 560,
       "window_30d": {
         "days_expected": 30,
         "days_present": 30,
-        "end": "2026-12-03",
-        "start": "2026-11-04",
-        "sum": 14740
+        "end": "2026-12-04",
+        "start": "2026-11-05",
+        "sum": 15450
       },
       "window_7d": {
         "days_expected": 7,
         "days_present": 7,
-        "end": "2026-12-03",
-        "start": "2026-11-27",
-        "sum": 1250
+        "end": "2026-12-04",
+        "start": "2026-11-28",
+        "sum": 1890
       }
     },
     {
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "definition": "Визиты Cloudflare Web Analytics (sum.visits): загрузки страницы, начатые с другого сайта. Это не уникальные посетители и не HTTP-запросы.",
       "delta_30d": null,
       "delta_30d_from": null,
@@ -99,21 +99,21 @@
       "status": "ok",
       "title": "Визиты",
       "unit": "visits",
-      "updated_at": "2026-12-03T01:56:17Z",
-      "value": 10,
+      "updated_at": "2026-12-04T04:04:02Z",
+      "value": 560,
       "window_30d": {
         "days_expected": 30,
         "days_present": 30,
-        "end": "2026-12-03",
-        "start": "2026-11-04",
-        "sum": 11680
+        "end": "2026-12-04",
+        "start": "2026-11-05",
+        "sum": 12250
       },
       "window_7d": {
         "days_expected": 7,
         "days_present": 7,
-        "end": "2026-12-03",
-        "start": "2026-11-27",
-        "sum": 650
+        "end": "2026-12-04",
+        "start": "2026-11-28",
+        "sum": 1210
       }
     },
     {
@@ -187,7 +187,7 @@
     }
   ],
   "freshness_hours": 36,
-  "generated_at": "2026-12-03T01:56:26Z",
+  "generated_at": "2026-12-04T04:04:11Z",
   "preview": false,
   "ranges": [
     "7d",
@@ -210,12 +210,12 @@
               "definition": "Текущее число участников канала по getChatMemberCount на момент снимка. История — это накопленные снимки, а не восстановленные прошлые дни. Сумма по каналам считает человека в двух каналах дважды и не является числом уникальных пользователей.",
               "delta_30d": null,
               "delta_30d_from": null,
-              "delta_7d": -1,
-              "delta_7d_from": "2026-11-26",
+              "delta_7d": 0,
+              "delta_7d_from": "2026-11-27",
               "kind": "snapshot",
               "label": "Подписчики",
-              "latest": 132,
-              "latest_date": "2026-12-03",
+              "latest": 133,
+              "latest_date": "2026-12-04",
               "latest_status": "confirmed",
               "metric": "subscribers",
               "series": "telegram_channels|avarlangme|subscribers",
@@ -238,11 +238,11 @@
               "delta_30d": null,
               "delta_30d_from": null,
               "delta_7d": 0,
-              "delta_7d_from": "2026-11-26",
+              "delta_7d_from": "2026-11-27",
               "kind": "snapshot",
               "label": "Подписчики",
               "latest": 18,
-              "latest_date": "2026-12-03",
+              "latest_date": "2026-12-04",
               "latest_status": "confirmed",
               "metric": "subscribers",
               "series": "telegram_channels|avar_kino|subscribers",
@@ -265,11 +265,11 @@
               "delta_30d": null,
               "delta_30d_from": null,
               "delta_7d": 0,
-              "delta_7d_from": "2026-11-26",
+              "delta_7d_from": "2026-11-27",
               "kind": "snapshot",
               "label": "Подписчики",
               "latest": 138,
-              "latest_date": "2026-12-03",
+              "latest_date": "2026-12-04",
               "latest_status": "confirmed",
               "metric": "subscribers",
               "series": "telegram_channels|avar_film|subscribers",
@@ -284,8 +284,8 @@
       ],
       "hint": "Секрет TELEGRAM_BOT_TOKEN. Бот должен иметь доступ к каналу: используется getChatMemberCount.",
       "id": "telegram_channels",
-      "last_attempt": "2026-12-03T01:56:17Z",
-      "last_success": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
+      "last_success": "2026-12-04T04:04:02Z",
       "note": null,
       "status": "ok",
       "title": "Telegram-каналы",
@@ -313,11 +313,11 @@
               "delta_30d": null,
               "delta_30d_from": null,
               "delta_7d": 0,
-              "delta_7d_from": "2026-11-26",
+              "delta_7d_from": "2026-11-27",
               "kind": "snapshot",
               "label": "Стикеров в наборе",
               "latest": 31,
-              "latest_date": "2026-12-03",
+              "latest_date": "2026-12-04",
               "latest_status": "confirmed",
               "metric": "sticker_count",
               "series": "telegram_stickers|AvarMe|sticker_count",
@@ -332,8 +332,8 @@
       ],
       "hint": "Тот же TELEGRAM_BOT_TOKEN. getStickerSet отдаёт состав набора и не отдаёт установки.",
       "id": "telegram_stickers",
-      "last_attempt": "2026-12-03T01:56:17Z",
-      "last_success": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
+      "last_success": "2026-12-04T04:04:02Z",
       "note": null,
       "status": "ok",
       "title": "Стикерпаки",
@@ -359,17 +359,17 @@
                 {
                   "label": "/",
                   "status": "confirmed",
-                  "value": 3580
+                  "value": 3600
                 },
                 {
                   "label": "/index.html",
                   "status": "confirmed",
-                  "value": 1020
+                  "value": 1100
                 },
                 {
                   "label": "/phrases.html",
                   "status": "confirmed",
-                  "value": 230
+                  "value": 260
                 }
               ]
             },
@@ -381,12 +381,12 @@
                 {
                   "label": "avar.me",
                   "status": "confirmed",
-                  "value": 2910
+                  "value": 3030
                 },
                 {
                   "label": "(прямой заход)",
                   "status": "confirmed",
-                  "value": 1180
+                  "value": 1170
                 },
                 {
                   "label": "www.google.com",
@@ -396,7 +396,7 @@
                 {
                   "label": "yandex.ru",
                   "status": "confirmed",
-                  "value": 150
+                  "value": 160
                 },
                 {
                   "label": "ya.ru",
@@ -423,7 +423,7 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Просмотры страниц",
-              "latest": 10,
+              "latest": 170,
               "latest_date": "2026-12-03",
               "latest_status": "estimated",
               "metric": "page_views",
@@ -431,17 +431,17 @@
               "unit": "views",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 30,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
-                "sum": 4830
+                "days_present": 29,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
+                "sum": 4960
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 7,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 950
+                "days_present": 6,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 1010
               }
             },
             {
@@ -452,7 +452,7 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Визиты",
-              "latest": 10,
+              "latest": 40,
               "latest_date": "2026-12-03",
               "latest_status": "estimated",
               "metric": "visits",
@@ -460,17 +460,17 @@
               "unit": "visits",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 30,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
-                "sum": 1920
+                "days_present": 29,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
+                "sum": 1930
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 7,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 370
+                "days_present": 6,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 360
               }
             },
             {
@@ -559,15 +559,15 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 6,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 60
               },
               "window_7d": {
                 "days_expected": 7,
                 "days_present": 1,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 10
               }
             },
@@ -588,15 +588,15 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 6,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 60
               },
               "window_7d": {
                 "days_expected": 7,
                 "days_present": 1,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 10
               }
             },
@@ -686,16 +686,16 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 7,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 70
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 4,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 40
+                "days_present": 3,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 30
               }
             },
             {
@@ -715,15 +715,15 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 7,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 50
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 4,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "days_present": 3,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 20
               }
             },
@@ -924,14 +924,14 @@
         {
           "breakdowns": [
             {
-              "as_of": "2026-12-02",
+              "as_of": "2026-12-04",
               "dimension": "path",
               "metric": "page_views",
               "rows": [
                 {
                   "label": "/",
                   "status": "confirmed",
-                  "value": 190
+                  "value": 180
                 },
                 {
                   "label": "/av-ru/%D0%BE%D0%B3%D1%8C.html",
@@ -941,14 +941,14 @@
               ]
             },
             {
-              "as_of": "2026-12-02",
+              "as_of": "2026-12-04",
               "dimension": "referrer",
               "metric": "page_views",
               "rows": [
                 {
                   "label": "(прямой заход)",
                   "status": "confirmed",
-                  "value": 9240
+                  "value": 9800
                 },
                 {
                   "label": "www.google.com",
@@ -980,25 +980,25 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Просмотры страниц",
-              "latest": 20,
-              "latest_date": "2026-12-02",
+              "latest": 560,
+              "latest_date": "2026-12-04",
               "latest_status": "estimated",
               "metric": "page_views",
               "series": "cloudflare|sources.avar.me|page_views",
               "unit": "views",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 29,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
-                "sum": 9530
+                "days_present": 30,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
+                "sum": 10090
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 6,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 200
+                "days_present": 7,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 770
               }
             },
             {
@@ -1009,25 +1009,25 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Визиты",
-              "latest": 20,
-              "latest_date": "2026-12-02",
+              "latest": 560,
+              "latest_date": "2026-12-04",
               "latest_status": "estimated",
               "metric": "visits",
               "series": "cloudflare|sources.avar.me|visits",
               "unit": "visits",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 29,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
-                "sum": 9490
+                "days_present": 30,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
+                "sum": 10050
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 6,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 200
+                "days_present": 7,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 770
               }
             },
             {
@@ -1071,7 +1071,7 @@
         {
           "breakdowns": [
             {
-              "as_of": "2026-12-02",
+              "as_of": "2026-12-03",
               "dimension": "path",
               "metric": "page_views",
               "rows": [
@@ -1083,14 +1083,14 @@
               ]
             },
             {
-              "as_of": "2026-12-02",
+              "as_of": "2026-12-03",
               "dimension": "referrer",
               "metric": "page_views",
               "rows": [
                 {
                   "label": "dev.avar.me",
                   "status": "confirmed",
-                  "value": 90
+                  "value": 110
                 },
                 {
                   "label": "(прямой заход)",
@@ -1112,25 +1112,25 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Просмотры страниц",
-              "latest": 10,
-              "latest_date": "2026-12-02",
+              "latest": 20,
+              "latest_date": "2026-12-03",
               "latest_status": "estimated",
               "metric": "page_views",
               "series": "cloudflare|dev.avar.me|page_views",
               "unit": "views",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 13,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
-                "sum": 190
+                "days_present": 14,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
+                "sum": 210
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 2,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
-                "sum": 20
+                "days_present": 3,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
+                "sum": 40
               }
             },
             {
@@ -1141,24 +1141,24 @@
               "delta_7d_from": null,
               "kind": "flow",
               "label": "Визиты",
-              "latest": 10,
-              "latest_date": "2026-12-02",
+              "latest": 0,
+              "latest_date": "2026-12-03",
               "latest_status": "estimated",
               "metric": "visits",
               "series": "cloudflare|dev.avar.me|visits",
               "unit": "visits",
               "window_30d": {
                 "days_expected": 30,
-                "days_present": 13,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "days_present": 14,
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 100
               },
               "window_7d": {
                 "days_expected": 7,
-                "days_present": 2,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "days_present": 3,
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 20
               }
             },
@@ -1248,15 +1248,15 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 5,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 50
               },
               "window_7d": {
                 "days_expected": 7,
                 "days_present": 3,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 30
               }
             },
@@ -1277,15 +1277,15 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 5,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 50
               },
               "window_7d": {
                 "days_expected": 7,
                 "days_present": 3,
-                "end": "2026-12-03",
-                "start": "2026-11-27",
+                "end": "2026-12-04",
+                "start": "2026-11-28",
                 "sum": 30
               }
             },
@@ -1350,8 +1350,8 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 1,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 10
               },
               "window_7d": null
@@ -1373,8 +1373,8 @@
               "window_30d": {
                 "days_expected": 30,
                 "days_present": 1,
-                "end": "2026-12-03",
-                "start": "2026-11-04",
+                "end": "2026-12-04",
+                "start": "2026-11-05",
                 "sum": 10
               },
               "window_7d": null
@@ -1420,8 +1420,8 @@
       ],
       "hint": "Секреты CLOUDFLARE_API_TOKEN (Account Analytics Read) и CLOUDFLARE_ACCOUNT_ID. У каждого сайта свой site_tag из data-cf-beacon. zone_id необязателен и нужен только для HTTP-запросов.",
       "id": "cloudflare",
-      "last_attempt": "2026-12-03T01:56:17Z",
-      "last_success": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
+      "last_success": "2026-12-04T04:04:02Z",
       "note": null,
       "status": "ok",
       "title": "Сайты",
@@ -1501,7 +1501,7 @@
       ],
       "hint": "Включите sources.apple.enabled и задайте APPLE_KEY_ID, APPLE_ISSUER_ID, APPLE_PRIVATE_KEY, APPLE_APP_ID. Один раз создайте ONGOING-запрос ключом Admin: python scripts/apple_request.py --confirm.",
       "id": "apple",
-      "last_attempt": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
       "last_success": null,
       "note": "Модуль подключён. Источник выключен в config.yaml и включается без изменений кода.",
       "status": "disabled",
@@ -1593,7 +1593,7 @@
       ],
       "hint": "Включите sources.google_play.enabled. Нужны GOOGLE_PLAY_CREDENTIALS и GOOGLE_PLAY_BUCKET. Play Developer Reporting API установки не отдаёт: модуль читает ежемесячные CSV из Cloud Storage.",
       "id": "google_play",
-      "last_attempt": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
       "last_success": null,
       "note": "Модуль подключён. Источник выключен в config.yaml и включается без изменений кода.",
       "status": "disabled",
@@ -1753,7 +1753,7 @@
       ],
       "hint": "Включите sources.telegram_bots.enabled и передайте TELEMETRY_FILE или TELEMETRY_URL. Счётчики пишет integrations/telegram_bot_analytics.py либо tgcloud-модуль integrations/tgcloud. Bot API историю использования не отдаёт.",
       "id": "telegram_bots",
-      "last_attempt": "2026-12-03T01:56:17Z",
+      "last_attempt": "2026-12-04T04:04:02Z",
       "last_success": null,
       "note": "Модуль подключён. Источник выключен в config.yaml и включается без изменений кода.",
       "status": "disabled",
