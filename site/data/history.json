@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:17:18Z",
+  "generated_at": "2026-12-10T17:56:00Z",
   "preview": false,
   "series": {
     "cloudflare|avar.me|page_views": [
@@ -4810,6 +4810,11 @@
         "date": "2026-12-09",
         "status": "confirmed",
         "value": 137
+      },
+      {
+        "date": "2026-12-10",
+        "status": "confirmed",
+        "value": 137
       }
     ],
     "telegram_channels|avar_kino|subscribers": [
@@ -4920,6 +4925,11 @@
       },
       {
         "date": "2026-12-09",
+        "status": "confirmed",
+        "value": 18
+      },
+      {
+        "date": "2026-12-10",
         "status": "confirmed",
         "value": 18
       }
@@ -5039,6 +5049,11 @@
         "date": "2026-12-09",
         "status": "confirmed",
         "value": 133
+      },
+      {
+        "date": "2026-12-10",
+        "status": "confirmed",
+        "value": 132
       }
     ],
     "telegram_stickers|AvarMe|sticker_count": [
@@ -5154,6 +5169,11 @@
       },
       {
         "date": "2026-12-09",
+        "status": "confirmed",
+        "value": 31
+      },
+      {
+        "date": "2026-12-10",
         "status": "confirmed",
         "value": 31
       }
