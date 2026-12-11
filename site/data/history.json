@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:56:00Z",
+  "generated_at": "2026-12-11T19:16:01Z",
   "preview": false,
   "series": {
     "cloudflare|avar.me|page_views": [
@@ -262,6 +262,11 @@
         "date": "2026-12-08",
         "status": "estimated",
         "value": 100
+      },
+      {
+        "date": "2026-12-11",
+        "status": "estimated",
+        "value": 300
       }
     ],
     "cloudflare|avar.me|page_views|country=AE": [
@@ -1525,6 +1530,11 @@
         "date": "2026-12-07",
         "status": "confirmed",
         "value": 100
+      },
+      {
+        "date": "2026-12-11",
+        "status": "delayed",
+        "value": 300
       }
     ],
     "cloudflare|avar.me|page_views|country=TW": [
@@ -2042,6 +2052,11 @@
         "date": "2026-12-08",
         "status": "estimated",
         "value": 100
+      },
+      {
+        "date": "2026-12-11",
+        "status": "estimated",
+        "value": 0
       }
     ],
     "cloudflare|dev.avar.me|page_views": [
@@ -4815,6 +4830,11 @@
         "date": "2026-12-10",
         "status": "confirmed",
         "value": 137
+      },
+      {
+        "date": "2026-12-11",
+        "status": "confirmed",
+        "value": 137
       }
     ],
     "telegram_channels|avar_kino|subscribers": [
@@ -4930,6 +4950,11 @@
       },
       {
         "date": "2026-12-10",
+        "status": "confirmed",
+        "value": 18
+      },
+      {
+        "date": "2026-12-11",
         "status": "confirmed",
         "value": 18
       }
@@ -5054,6 +5079,11 @@
         "date": "2026-12-10",
         "status": "confirmed",
         "value": 132
+      },
+      {
+        "date": "2026-12-11",
+        "status": "confirmed",
+        "value": 132
       }
     ],
     "telegram_stickers|AvarMe|sticker_count": [
@@ -5174,6 +5204,11 @@
       },
       {
         "date": "2026-12-10",
+        "status": "confirmed",
+        "value": 31
+      },
+      {
+        "date": "2026-12-11",
         "status": "confirmed",
         "value": 31
       }
