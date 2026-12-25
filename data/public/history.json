@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:01:07Z",
+  "generated_at": "2026-12-25T10:07:34Z",
   "preview": false,
   "series": {
     "cloudflare|avar.me|page_views": [
@@ -337,6 +337,16 @@
         "date": "2026-12-23",
         "status": "estimated",
         "value": 500
+      },
+      {
+        "date": "2026-12-24",
+        "status": "estimated",
+        "value": 300
+      },
+      {
+        "date": "2026-12-25",
+        "status": "estimated",
+        "value": 300
       }
     ],
     "cloudflare|avar.me|page_views|country=AE": [
@@ -462,17 +472,27 @@
       {
         "date": "2026-12-21",
         "status": "confirmed",
-        "value": 100
+        "value": 30
       },
       {
         "date": "2026-12-22",
         "status": "confirmed",
-        "value": 200
+        "value": 140
       },
       {
         "date": "2026-12-23",
         "status": "confirmed",
-        "value": 400
+        "value": 120
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 30
+      },
+      {
+        "date": "2026-12-25",
+        "status": "delayed",
+        "value": 40
       }
     ],
     "cloudflare|avar.me|page_views|country=AU": [
@@ -621,7 +641,17 @@
       {
         "date": "2026-12-15",
         "status": "confirmed",
-        "value": 100
+        "value": 10
+      },
+      {
+        "date": "2026-12-22",
+        "status": "confirmed",
+        "value": 20
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|avar.me|page_views|country=BA": [
@@ -635,7 +665,7 @@
       {
         "date": "2026-12-18",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       }
     ],
     "cloudflare|avar.me|page_views|country=BY": [
@@ -651,6 +681,11 @@
       },
       {
         "date": "2026-11-01",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-22",
         "status": "confirmed",
         "value": 10
       }
@@ -699,7 +734,7 @@
       {
         "date": "2026-12-15",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-17",
@@ -835,7 +870,12 @@
       },
       {
         "date": "2026-12-22",
-        "status": "delayed",
+        "status": "confirmed",
+        "value": 20
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
         "value": 10
       }
     ],
@@ -939,12 +979,12 @@
       {
         "date": "2026-12-19",
         "status": "confirmed",
-        "value": 100
+        "value": 50
       },
       {
         "date": "2026-12-22",
         "status": "confirmed",
-        "value": 200
+        "value": 60
       }
     ],
     "cloudflare|avar.me|page_views|country=IL": [
@@ -1133,7 +1173,7 @@
       {
         "date": "2026-11-26",
         "status": "confirmed",
-        "value": 100
+        "value": 150
       },
       {
         "date": "2026-11-29",
@@ -1143,37 +1183,37 @@
       {
         "date": "2026-11-30",
         "status": "confirmed",
-        "value": 100
+        "value": 230
       },
       {
         "date": "2026-12-01",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-03",
         "status": "confirmed",
-        "value": 100
+        "value": 60
       },
       {
         "date": "2026-12-04",
         "status": "confirmed",
-        "value": 200
+        "value": 90
       },
       {
         "date": "2026-12-05",
         "status": "confirmed",
-        "value": 300
+        "value": 200
       },
       {
         "date": "2026-12-06",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-12-07",
         "status": "confirmed",
-        "value": 200
+        "value": 250
       },
       {
         "date": "2026-12-11",
@@ -1193,11 +1233,21 @@
       {
         "date": "2026-12-16",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-18",
         "status": "confirmed",
+        "value": 20
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 20
+      },
+      {
+        "date": "2026-12-25",
+        "status": "delayed",
         "value": 20
       }
     ],
@@ -1212,7 +1262,7 @@
       {
         "date": "2026-12-05",
         "status": "confirmed",
-        "value": 100
+        "value": 30
       }
     ],
     "cloudflare|avar.me|page_views|country=PK": [
@@ -1433,7 +1483,7 @@
       {
         "date": "2026-11-26",
         "status": "confirmed",
-        "value": 100
+        "value": 80
       },
       {
         "date": "2026-11-27",
@@ -1453,7 +1503,7 @@
       {
         "date": "2026-11-30",
         "status": "confirmed",
-        "value": 100
+        "value": 40
       },
       {
         "date": "2026-12-01",
@@ -1473,7 +1523,7 @@
       {
         "date": "2026-12-04",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-05",
@@ -1483,17 +1533,17 @@
       {
         "date": "2026-12-06",
         "status": "confirmed",
-        "value": 200
+        "value": 170
       },
       {
         "date": "2026-12-07",
         "status": "confirmed",
-        "value": 100
+        "value": 40
       },
       {
         "date": "2026-12-08",
         "status": "confirmed",
-        "value": 100
+        "value": 40
       },
       {
         "date": "2026-12-09",
@@ -1533,12 +1583,12 @@
       {
         "date": "2026-12-16",
         "status": "confirmed",
-        "value": 200
+        "value": 140
       },
       {
         "date": "2026-12-17",
         "status": "confirmed",
-        "value": 100
+        "value": 50
       },
       {
         "date": "2026-12-18",
@@ -1548,7 +1598,7 @@
       {
         "date": "2026-12-20",
         "status": "confirmed",
-        "value": 200
+        "value": 50
       },
       {
         "date": "2026-12-21",
@@ -1557,8 +1607,23 @@
       },
       {
         "date": "2026-12-22",
+        "status": "confirmed",
+        "value": 140
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 170
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 130
+      },
+      {
+        "date": "2026-12-25",
         "status": "delayed",
-        "value": 60
+        "value": 20
       }
     ],
     "cloudflare|avar.me|page_views|country=SA": [
@@ -1580,7 +1645,7 @@
       {
         "date": "2026-12-12",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-13",
@@ -1811,7 +1876,7 @@
       {
         "date": "2026-11-27",
         "status": "confirmed",
-        "value": 100
+        "value": 30
       },
       {
         "date": "2026-11-29",
@@ -1821,7 +1886,7 @@
       {
         "date": "2026-11-30",
         "status": "confirmed",
-        "value": 200
+        "value": 40
       },
       {
         "date": "2026-12-03",
@@ -1841,7 +1906,7 @@
       {
         "date": "2026-12-07",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-12-09",
@@ -1856,7 +1921,7 @@
       {
         "date": "2026-12-11",
         "status": "confirmed",
-        "value": 300
+        "value": 110
       },
       {
         "date": "2026-12-12",
@@ -1872,6 +1937,11 @@
         "date": "2026-12-20",
         "status": "confirmed",
         "value": 20
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|avar.me|page_views|country=TW": [
@@ -1930,7 +2000,7 @@
       {
         "date": "2026-12-23",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       }
     ],
     "cloudflare|avar.me|page_views|country=US": [
@@ -2082,7 +2152,7 @@
       {
         "date": "2026-11-27",
         "status": "confirmed",
-        "value": 100
+        "value": 30
       },
       {
         "date": "2026-11-28",
@@ -2132,12 +2202,27 @@
       {
         "date": "2026-12-15",
         "status": "confirmed",
-        "value": 200
+        "value": 40
       },
       {
         "date": "2026-12-21",
         "status": "confirmed",
         "value": 10
+      },
+      {
+        "date": "2026-12-22",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 40
+      },
+      {
+        "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 40
       }
     ],
     "cloudflare|avar.me|page_views|country=UZ": [
@@ -2499,6 +2584,16 @@
         "date": "2026-12-23",
         "status": "estimated",
         "value": 200
+      },
+      {
+        "date": "2026-12-24",
+        "status": "estimated",
+        "value": 200
+      },
+      {
+        "date": "2026-12-25",
+        "status": "estimated",
+        "value": 0
       }
     ],
     "cloudflare|dev.avar.me|page_views": [
@@ -2678,6 +2773,11 @@
       },
       {
         "date": "2026-12-05",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-23",
         "status": "confirmed",
         "value": 10
       }
@@ -3059,7 +3159,7 @@
       {
         "date": "2026-12-16",
         "status": "confirmed",
-        "value": 100
+        "value": 30
       }
     ],
     "cloudflare|en.avar.me|visits": [
@@ -3206,6 +3306,16 @@
       },
       {
         "date": "2026-12-15",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-22",
+        "status": "confirmed",
+        "value": 20
+      },
+      {
+        "date": "2026-12-23",
         "status": "confirmed",
         "value": 10
       }
@@ -3371,6 +3481,11 @@
       },
       {
         "date": "2026-12-07",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-23",
         "status": "confirmed",
         "value": 10
       }
@@ -4139,17 +4254,17 @@
       {
         "date": "2026-12-03",
         "status": "confirmed",
-        "value": 100
+        "value": 40
       },
       {
         "date": "2026-12-04",
         "status": "confirmed",
-        "value": 3600
+        "value": 4630
       },
       {
         "date": "2026-12-05",
         "status": "confirmed",
-        "value": 300
+        "value": 610
       },
       {
         "date": "2026-12-06",
@@ -4164,7 +4279,7 @@
       {
         "date": "2026-12-13",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-12-15",
@@ -4189,10 +4304,20 @@
       {
         "date": "2026-12-19",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-12-20",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 30
+      },
+      {
+        "date": "2026-12-24",
         "status": "confirmed",
         "value": 10
       }
@@ -4531,6 +4656,11 @@
         "date": "2026-10-31",
         "status": "confirmed",
         "value": 70
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|sources.avar.me|page_views|country=MY": [
@@ -4740,7 +4870,7 @@
       {
         "date": "2026-11-26",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-11-27",
@@ -4770,7 +4900,7 @@
       {
         "date": "2026-12-04",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-08",
@@ -4805,7 +4935,7 @@
       {
         "date": "2026-12-18",
         "status": "confirmed",
-        "value": 100
+        "value": 20
       },
       {
         "date": "2026-12-19",
@@ -4820,6 +4950,16 @@
       {
         "date": "2026-12-21",
         "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-22",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2026-12-25",
+        "status": "delayed",
         "value": 10
       }
     ],
@@ -5037,6 +5177,11 @@
         "date": "2026-12-21",
         "status": "confirmed",
         "value": 10
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|sources.avar.me|page_views|country=TW": [
@@ -5177,7 +5322,7 @@
       {
         "date": "2026-12-06",
         "status": "confirmed",
-        "value": 100
+        "value": 10
       },
       {
         "date": "2026-12-07",
@@ -5193,6 +5338,11 @@
         "date": "2026-12-19",
         "status": "confirmed",
         "value": 20
+      },
+      {
+        "date": "2026-12-23",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|sources.avar.me|page_views|country=UY": [
@@ -5788,6 +5938,11 @@
         "date": "2026-12-24",
         "status": "confirmed",
         "value": 137
+      },
+      {
+        "date": "2026-12-25",
+        "status": "confirmed",
+        "value": 137
       }
     ],
     "telegram_channels|avar_kino|subscribers": [
@@ -5973,6 +6128,11 @@
       },
       {
         "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 18
+      },
+      {
+        "date": "2026-12-25",
         "status": "confirmed",
         "value": 18
       }
@@ -6167,6 +6327,11 @@
         "date": "2026-12-24",
         "status": "confirmed",
         "value": 144
+      },
+      {
+        "date": "2026-12-25",
+        "status": "confirmed",
+        "value": 144
       }
     ],
     "telegram_stickers|AvarMe|sticker_count": [
@@ -6357,6 +6522,11 @@
       },
       {
         "date": "2026-12-24",
+        "status": "confirmed",
+        "value": 31
+      },
+      {
+        "date": "2026-12-25",
         "status": "confirmed",
         "value": 31
       }
