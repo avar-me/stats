@@ -2,10 +2,10 @@
   "meta": {
     "entity_errors": {},
     "entity_info": {},
-    "last_attempt": "2027-01-01T10:52:12Z",
+    "last_attempt": "2027-01-02T10:06:23Z",
     "last_error": null,
     "last_records": 3,
-    "last_success": "2027-01-01T10:52:12Z",
+    "last_success": "2027-01-02T10:06:23Z",
     "state": "ok",
     "warnings": []
   },
@@ -608,6 +608,19 @@
       "unit": "subscribers",
       "value": 137.0
     },
+    "telegram_channels|avar_film|subscribers|2027-01-02|": {
+      "aggregation": "snapshot",
+      "collected_at": "2027-01-02T10:06:23Z",
+      "date": "2027-01-02",
+      "dimensions": {},
+      "entity": "avar_film",
+      "metric": "subscribers",
+      "revision": "2027-01-02T10:06:23Z",
+      "source": "telegram_channels",
+      "status": "confirmed",
+      "unit": "subscribers",
+      "value": 137.0
+    },
     "telegram_channels|avar_kino|subscribers|2026-11-16|": {
       "aggregation": "snapshot",
       "collected_at": "2026-11-16T21:33:52Z",
@@ -1188,6 +1201,19 @@
       "entity": "avar_kino",
       "metric": "subscribers",
       "revision": "2027-01-01T10:52:12Z",
+      "source": "telegram_channels",
+      "status": "confirmed",
+      "unit": "subscribers",
+      "value": 18.0
+    },
+    "telegram_channels|avar_kino|subscribers|2027-01-02|": {
+      "aggregation": "snapshot",
+      "collected_at": "2027-01-02T10:06:23Z",
+      "date": "2027-01-02",
+      "dimensions": {},
+      "entity": "avar_kino",
+      "metric": "subscribers",
+      "revision": "2027-01-02T10:06:23Z",
       "source": "telegram_channels",
       "status": "confirmed",
       "unit": "subscribers",
@@ -1786,6 +1812,19 @@
       "entity": "avarlangme",
       "metric": "subscribers",
       "revision": "2027-01-01T10:52:12Z",
+      "source": "telegram_channels",
+      "status": "confirmed",
+      "unit": "subscribers",
+      "value": 145.0
+    },
+    "telegram_channels|avarlangme|subscribers|2027-01-02|": {
+      "aggregation": "snapshot",
+      "collected_at": "2027-01-02T10:06:23Z",
+      "date": "2027-01-02",
+      "dimensions": {},
+      "entity": "avarlangme",
+      "metric": "subscribers",
+      "revision": "2027-01-02T10:06:23Z",
       "source": "telegram_channels",
       "status": "confirmed",
       "unit": "subscribers",

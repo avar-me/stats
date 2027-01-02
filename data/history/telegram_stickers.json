@@ -11,10 +11,10 @@
         "url": "https://t.me/addstickers/AvarMe"
       }
     },
-    "last_attempt": "2027-01-01T10:52:12Z",
+    "last_attempt": "2027-01-02T10:06:23Z",
     "last_error": null,
     "last_records": 1,
-    "last_success": "2027-01-01T10:52:12Z",
+    "last_success": "2027-01-02T10:06:23Z",
     "state": "ok",
     "warnings": []
   },
@@ -612,6 +612,19 @@
       "entity": "AvarMe",
       "metric": "sticker_count",
       "revision": "2027-01-01T10:52:12Z",
+      "source": "telegram_stickers",
+      "status": "confirmed",
+      "unit": "stickers",
+      "value": 31.0
+    },
+    "telegram_stickers|AvarMe|sticker_count|2027-01-02|": {
+      "aggregation": "snapshot",
+      "collected_at": "2027-01-02T10:06:23Z",
+      "date": "2027-01-02",
+      "dimensions": {},
+      "entity": "AvarMe",
+      "metric": "sticker_count",
+      "revision": "2027-01-02T10:06:23Z",
       "source": "telegram_stickers",
       "status": "confirmed",
       "unit": "stickers",

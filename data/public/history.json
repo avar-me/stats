@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:52:21Z",
+  "generated_at": "2027-01-02T10:06:33Z",
   "preview": false,
   "series": {
     "cloudflare|avar.me|page_views": [
@@ -381,7 +381,12 @@
       {
         "date": "2027-01-01",
         "status": "estimated",
-        "value": 40
+        "value": 160
+      },
+      {
+        "date": "2027-01-02",
+        "status": "estimated",
+        "value": 120
       }
     ],
     "cloudflare|avar.me|page_views|country=AE": [
@@ -558,6 +563,11 @@
         "date": "2026-12-31",
         "status": "confirmed",
         "value": 50
+      },
+      {
+        "date": "2027-01-01",
+        "status": "confirmed",
+        "value": 30
       }
     ],
     "cloudflare|avar.me|page_views|country=AU": [
@@ -1788,8 +1798,13 @@
       },
       {
         "date": "2027-01-01",
+        "status": "confirmed",
+        "value": 120
+      },
+      {
+        "date": "2027-01-02",
         "status": "delayed",
-        "value": 40
+        "value": 110
       }
     ],
     "cloudflare|avar.me|page_views|country=SA": [
@@ -1894,6 +1909,13 @@
       },
       {
         "date": "2026-12-19",
+        "status": "confirmed",
+        "value": 10
+      }
+    ],
+    "cloudflare|avar.me|page_views|country=TN": [
+      {
+        "date": "2027-01-01",
         "status": "confirmed",
         "value": 10
       }
@@ -2143,6 +2165,11 @@
         "date": "2026-12-30",
         "status": "confirmed",
         "value": 40
+      },
+      {
+        "date": "2027-01-02",
+        "status": "delayed",
+        "value": 10
       }
     ],
     "cloudflare|avar.me|page_views|country=TW": [
@@ -2844,7 +2871,12 @@
       {
         "date": "2027-01-01",
         "status": "estimated",
-        "value": 40
+        "value": 130
+      },
+      {
+        "date": "2027-01-02",
+        "status": "estimated",
+        "value": 110
       }
     ],
     "cloudflare|dev.avar.me|page_views": [
@@ -3133,7 +3165,7 @@
       },
       {
         "date": "2027-01-01",
-        "status": "delayed",
+        "status": "confirmed",
         "value": 10
       }
     ],
@@ -4323,6 +4355,11 @@
         "date": "2026-12-30",
         "status": "estimated",
         "value": 30
+      },
+      {
+        "date": "2027-01-01",
+        "status": "estimated",
+        "value": 20
       }
     ],
     "cloudflare|sources.avar.me|page_views|country=AE": [
@@ -4399,6 +4436,11 @@
       },
       {
         "date": "2026-12-20",
+        "status": "confirmed",
+        "value": 10
+      },
+      {
+        "date": "2027-01-01",
         "status": "confirmed",
         "value": 10
       }
@@ -5874,6 +5916,11 @@
         "date": "2026-12-23",
         "status": "confirmed",
         "value": 10
+      },
+      {
+        "date": "2027-01-01",
+        "status": "confirmed",
+        "value": 10
       }
     ],
     "cloudflare|sources.avar.me|page_views|country=UY": [
@@ -6296,6 +6343,11 @@
         "date": "2026-12-30",
         "status": "estimated",
         "value": 30
+      },
+      {
+        "date": "2027-01-01",
+        "status": "estimated",
+        "value": 20
       }
     ],
     "cloudflare|stats.avar.me|page_views": [
@@ -6549,6 +6601,11 @@
         "date": "2027-01-01",
         "status": "confirmed",
         "value": 137
+      },
+      {
+        "date": "2027-01-02",
+        "status": "confirmed",
+        "value": 137
       }
     ],
     "telegram_channels|avar_kino|subscribers": [
@@ -6774,6 +6831,11 @@
       },
       {
         "date": "2027-01-01",
+        "status": "confirmed",
+        "value": 18
+      },
+      {
+        "date": "2027-01-02",
         "status": "confirmed",
         "value": 18
       }
@@ -7008,6 +7070,11 @@
         "date": "2027-01-01",
         "status": "confirmed",
         "value": 145
+      },
+      {
+        "date": "2027-01-02",
+        "status": "confirmed",
+        "value": 145
       }
     ],
     "telegram_stickers|AvarMe|sticker_count": [
@@ -7238,6 +7305,11 @@
       },
       {
         "date": "2027-01-01",
+        "status": "confirmed",
+        "value": 31
+      },
+      {
+        "date": "2027-01-02",
         "status": "confirmed",
         "value": 31
       }
